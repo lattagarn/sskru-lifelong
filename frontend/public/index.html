@@ -1,0 +1,188 @@
+<!-- frontend/public/index.html -->
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/img/SskruLogo.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/assets/img/SskruLogo.png"
+    />
+    <link rel="apple-touch-icon" href="/assets/img/SskruLogo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FFB300" />
+    <meta
+      name="description"
+      content="ระบบจัดการเรียนรู้ตลอดชีวิต มหาวิทยาลัยราชภัฏศรีสะเกษ (SSKRU Lifelong)"
+    />
+    <meta
+      name="keywords"
+      content="การศึกษา, เรียนรู้ตลอดชีวิต, อุดมศึกษา, ราชภัฏศรีสะเกษ"
+    />
+    <meta name="author" content="SSKRU" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lifelong.sskru.ac.th/" />
+    <meta property="og:title" content="SSKRU Lifelong - เรียนรู้ตลอดชีวิต" />
+    <meta
+      property="og:description"
+      content="ระบบจัดการเรียนรู้ตลอดชีวิต มหาวิทยาลัยราชภัฏศรีสะเกษ"
+    />
+    <meta property="og:image" content="%PUBLIC_URL%/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://lifelong.sskru.ac.th/" />
+    <meta
+      property="twitter:title"
+      content="SSKRU Lifelong - เรียนรู้ตลอดชีวิต"
+    />
+    <meta
+      property="twitter:description"
+      content="ระบบจัดการเรียนรู้ตลอดชีวิต มหาวิทยาลัยราชภัฏศรีสะเกษ"
+    />
+    <meta property="twitter:image" content="%PUBLIC_URL%/og-image.jpg" />
+
+    <!-- Android -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="SSKRU Lifelong" />
+
+    <!-- iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="SSKRU Lifelong" />
+
+    <!-- Windows -->
+    <meta name="msapplication-TileColor" content="#FFB300" />
+    <meta
+      name="msapplication-TileImage"
+      content="%PUBLIC_URL%/ms-icon-144x144.png"
+    />
+    <meta name="theme-color" content="#FFB300" />
+
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- Preload logo -->
+    <link rel="preload" as="image" href="/assets/img/SskruLogo.png" />
+
+    <!-- DNS prefetch -->
+    <link rel="dns-prefetch" href="https://www.lifelong.sskru.ac.th" />
+    <title>
+      SSKRU Lifelong - ระบบจัดการเรียนรู้ตลอดชีวิต มหาวิทยาลัยราชภัฏศรีสะเกษ
+    </title>
+  </head>
+  <body>
+    <noscript>
+      <div
+        style="
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          font-family: &quot;Prompt&quot;, &quot;Sarabun&quot;, sans-serif;
+          text-align: center;
+          padding: 20px;
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          color: white;
+        "
+      >
+        <div>
+          <h1 style="font-size: 2.5rem; margin-bottom: 1rem">
+            🚀 SSKRU Lifelong
+          </h1>
+          <p style="font-size: 1.2rem; margin-bottom: 2rem">
+            ขออภัย เว็บไซต์จำเป็นต้องเปิดใช้งาน JavaScript
+          </p>
+          <p style="font-size: 1rem; opacity: 0.9">
+            กรุณาเปิดใช้งาน JavaScript ในเบราว์เซอร์ของคุณ
+          </p>
+          <hr
+            style="
+              width: 50px;
+              margin: 30px auto;
+              border: 1px solid rgba(255, 255, 255, 0.3);
+            "
+          />
+          <p style="font-size: 0.9rem; opacity: 0.8">
+            มหาวิทยาลัยราชภัฏศรีสะเกษ
+          </p>
+        </div>
+      </div>
+    </noscript>
+
+    <div id="root"></div>
+
+    <!-- Loading indicator while React loads -->
+    <div
+      id="initial-loader"
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        transition: opacity 0.3s;
+      "
+    >
+      <div style="text-align: center">
+        <div
+          style="
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-top: 5px solid #ffb300;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+          "
+        ></div>
+        <h2 style="color: white; font-size: 1.8rem; margin-bottom: 10px">
+          SSKRU Lifelong
+        </h2>
+        <p style="color: rgba(255, 255, 255, 0.8)">กำลังโหลดระบบ...</p>
+      </div>
+    </div>
+
+    <style>
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      #initial-loader.fade-out {
+        opacity: 0;
+        pointer-events: none;
+      }
+    </style>
+
+    <script>
+      // Hide loader when React is ready
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          document.getElementById("initial-loader").classList.add("fade-out");
+        }, 500);
+      });
+    </script>
+  </body>
+</html>

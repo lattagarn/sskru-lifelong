@@ -1,0 +1,15 @@
+# frontend/public/robots.txt
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin pages
+Disallow: /admin/
+Disallow: /user/
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://lifelong.sskru.ac.th/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 10
